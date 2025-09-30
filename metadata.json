@@ -1,0 +1,5 @@
+{
+  "name": "PDF Content Shifter & Merger",
+  "description": "An application to upload multiple PDFs, shift their content downwards by 2cm, merge them into a single file, and download the result.",
+  "requestFramePermissions": []
+}
